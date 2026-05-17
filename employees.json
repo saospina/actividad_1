@@ -1,0 +1,17 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "string",
+      "position": "dev",
+      "contracts": [
+        {
+          "contract_id": 101,
+          "start_date": "2023-02-15",
+          "end_date": "2024-02-15",
+          "salary": 3500.0
+        }
+      ]
+    }
+  ]
+}
